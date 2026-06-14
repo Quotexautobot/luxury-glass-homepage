@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURUM — Ultra Luxury Living</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Montserrat:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-ring"></div>
+            <div class="preloader-ring"></div>
+            <div class="preloader-ring"></div>
+            <span class="preloader-text">AURUM</span>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Floating Particles Canvas -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="glass-nav" id="mainNav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">◇</span>
+                <span class="logo-text">AURUM</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="nav-link active" data-text="Home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-text="About">About</a></li>
+                <li><a href="#services" class="nav-link" data-text="Services">Services</a></li>
+                <li><a href="#portfolio" class="nav-link" data-text="Portfolio">Portfolio</a></li>
+                <li><a href="#testimonials" class="nav-link" data-text="Testimonials">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link" data-text="Contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="nav-cta glass-button">Reserve Now</button>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobileMenu">
+        <div class="mobile-menu-glass">
+            <ul class="mobile-nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-bg-layers">
+            <div class="hero-gradient-orb orb-1"></div>
+            <div class="hero-gradient-orb orb-2"></div>
+            <div class="hero-gradient-orb orb-3"></div>
+            <div class="hero-gradient-orb orb-4"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge glass-badge animate-on-scroll">
+                <span class="badge-diamond">◇</span>
+                <span>Exclusive Collection 2026</span>
+            </div>
+            <h1 class="hero-title animate-on-scroll">
+                <span class="title-line">
+                    <span class="title-word" data-delay="0">Redefining</span>
+                </span>
+                <span class="title-line">
+                    <span class="title-word gold-text" data-delay="1">Ultra Luxury</span>
+                </span>
+                <span class="title-line">
+                    <span class="title-word" data-delay="2">Experience</span>
+                </span>
+            </h1>
+            <p class="hero-subtitle animate-on-scroll">
+                Where timeless elegance meets contemporary opulence. Discover a world crafted for the extraordinary few.
+            </p>
+            <div class="hero-cta-group animate-on-scroll">
+                <a href="#portfolio" class="cta-primary glass-cta">
+                    <span>Explore Collection</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#about" class="cta-secondary">
+                    <span class="cta-play-icon">
+                        <i class="fas fa-play"></i>
+                    </span>
+                    <span>Watch Story</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll to Explore</span>
+        </div>
+        <div class="hero-side-text">EST. 2024</div>
+    </section>
+
+    <!-- Marquee Section -->
+    <section class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>◇ LUXURY</span>
+                <span>◇ ELEGANCE</span>
+                <span>◇ PRESTIGE</span>
+                <span>◇ OPULENCE</span>
+                <span>◇ REFINEMENT</span>
+                <span>◇ GRANDEUR</span>
+                <span>◇ LUXURY</span>
+                <span>◇ ELEGANCE</span>
+                <span>◇ PRESTIGE</span>
+                <span>◇ OPULENCE</span>
+                <span>◇ REFINEMENT</span>
+                <span>◇ GRANDEUR</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section section-padding" id="about">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-label glass-badge">About Us</span>
+                <h2 class="section-title">The Art of <span class="gold-text">Exquisite</span> Living</h2>
+                <div class="section-divider">
+                    <span class="divider-diamond">◇</span>
+                </div>
+            </div>
+            <div class="about-grid">
+                <div class="about-image-col animate-on-scroll">
+                    <div class="about-image-wrapper glass-frame">
+                        <div class="about-image" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);">
+                            <div class="image-overlay-text">
+                                <span class="overlay-number">25+</span>
+                                <span class="overlay-label">Years of Excellence</span>
+                            </div>
+                        </div>
+                        <div class="floating-badge glass-card">
+                            <i class="fas fa-award"></i>
+                            <span>Award Winning</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content-col">
+                    <div class="about-text animate-on-scroll">
+                        <h3>Crafted for the <em>Extraordinary</em></h3>
+                        <p>For over two decades, AURUM has been the definitive standard in ultra-luxury experiences. Our philosophy transcends mere aesthetics — we create living masterpieces that resonate with the soul of sophistication.</p>
+                        <p>Every detail is meticulously curated, every material sourced from the world's finest artisans, every space designed to evoke a profound sense of belonging among the extraordinary.</p>
+                    </div>
+                    <div class="about-features animate-on-scroll">
+                        <div class="feature-item glass-card-sm">
+                            <div class="feature-icon"><i class="fas fa-gem"></i></div>
+                            <div class="feature-text">
+                                <h4>Bespoke Design</h4>
+                                <p>Tailored to your unique vision</p>
+                            </div>
+                        </div>
+                        <div class="feature-item glass-card-sm">
+                            <div class="feature-icon"><i class="fas fa-crown"></i></div>
+                            <div class="feature-text">
+                                <h4>Premium Materials</h4>
+                                <p>Sourced from master artisans</p>
+                            </div>
+                        </div>
+                        <div class="feature-item glass-card-sm">
+                            <div class="feature-icon"><i class="fas fa-star"></i></div>
+                            <div class="feature-text">
+                                <h4>White Glove Service</h4>
+                                <p>Unparalleled attention to detail</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="stats-bg-gradient"></div>
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item glass-card animate-on-scroll">
+                    <div class="stat-number" data-target="250">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-label">Luxury Projects</div>
+                    <div class="stat-underline"></div>
+                </div>
+                <div class="stat-item glass-card animate-on-scroll">
+                    <div class="stat-number" data-target="48">0</div>
+                    <div class="stat-suffix">Countries</div>
+                    <div class="stat-label">Global Presence</div>
+                    <div class="stat-underline"></div>
+                </div>
+                <div class="stat-item glass-card animate-on-scroll">
+                    <div class="stat-number" data-target="99">0</div>
+                    <div class="stat-suffix">%</div>
+                    <div class="stat-label">Client Satisfaction</div>
+                    <div class="stat-underline"></div>
+                </div>
+                <div class="stat-item glass-card animate-on-scroll">
+                    <div class="stat-number" data-target="15">0</div>
+                    <div class="stat-suffix">Awards</div>
+                    <div class="stat-label">International Recognition</div>
+                    <div class="stat-underline"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section section-padding" id="services">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-label glass-badge">Our Services</span>
+                <h2 class="section-title">Unmatched <span class="gold-text">Luxury</span> Services</h2>
+                <div class="section-divider">
+                    <span class="divider-diamond">◇</span>
+                </div>
+            </div>
+            <div class="services-grid">
+                <div class="service-card glass-card animate-on-scroll" data-tilt>
+                    <div class="service-icon-wrap">
+                        <div class="service-icon glass-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="service-glow"></div>
+                    </div>
+                    <h3>Architecture</h3>
+                    <p>Visionary architectural masterpieces that redefine skylines and set new standards in luxury living spaces worldwide.</p>
+                    <a href="#" class="service-link">
+                        <span>Discover</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <div class="card-shine"></div>
+                </div>
+                <div class="service-card glass-card animate-on-scroll" data-tilt>
+                    <div class="service-icon-wrap">
+                        <div class="service-icon glass-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <div class="service-glow"></div>
+                    </div>
+                    <h3>Interior Design</h3>
+                    <p>Bespoke interiors that harmonize art, comfort, and functionality into breathtaking living environments.</p>
+                    <a href="#" class="service-link">
+                        <span>Discover</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <div class="card-shine"></div>
+                </div>
+                <div class="service-card glass-card animate-on-scroll" data-tilt>
+                    <div class="service-icon-wrap">
+                        <div class="service-icon glass-icon">
+                            <i class="fas fa-yacht"></i>
+                        </div>
+                        <div class="service-glow"></div>
+                    </div>
+                    <h3>Yacht & Aviation</h3>
+                    <p>Custom-designed superyachts and private jets that embody the pinnacle of mobile luxury lifestyle.</p>
+                    <a href="#" class="service-link">
+                        <span>Discover</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <div class="card-shine"></div>
+                </div>
+                <div class="service-card glass-card animate-on-scroll" data-tilt>
+                    <div class="service-icon-wrap">
+                        <div class="service-icon glass-icon">
+                            <i class="fas fa-concierge-bell"></i>
+                        </div>
+                        <div class="service-glow"></div>
+                    </div>
+                    <h3>Concierge</h3>
+                    <p>24/7 world-class concierge services ensuring every desire is fulfilled with impeccable precision.</p>
+                    <a href="#" class="service-link">
+                        <span>Discover</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <div class="card-shine"></div>
+                </div>
+                <div class="service-card glass-card animate-on-scroll" data-tilt>
+                    <div class="service-icon-wrap">
+                        <div class="service-icon glass-icon">
+                            <i class="fas fa-wine-glass-alt"></i>
+                        </div>
+                        <div class="service-glow"></div>
+                    </div>
+                    <h3>Fine Living</h3>
+                    <p>Curated lifestyle experiences from private wine cellars to exclusive art collections and rare acquisitions.</p>
+                    <a href="#" class="service-link">
+                        <span>Discover</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <div class="card-shine"></div>
+                </div>
+                <div class="service-card glass-card animate-on-scroll" data-tilt>
+                    <div class="service-icon-wrap">
+                        <div class="service-icon glass-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="service-glow"></div>
+                    </div>
+                    <h3>Security & Privacy</h3>
+                    <p>State-of-the-art security systems and complete privacy solutions for the world's most discerning individuals.</p>
+                    <a href="#" class="service-link">
+                        <span>Discover</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <div class="card-shine"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured / Portfolio Section -->
+    <section class="portfolio-section section-padding" id="portfolio">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-label glass-badge">Portfolio</span>
+                <h2 class="section-title">Masterpieces of <span class="gold-text">Distinction</span></h2>
+                <div class="section-divider">
+                    <span class="divider-diamond">◇</span>
+                </div>
+            </div>
+            <div class="portfolio-filter animate-on-scroll">
+                <button class="filter-btn glass-pill active" data-filter="all">All</button>
+                <button class="filter-btn glass-pill" data-filter="residences">Residences</button>
+                <button class="filter-btn glass-pill" data-filter="hotels">Hotels</button>
+                <button class="filter-btn glass-pill" data-filter="yachts">Yachts</button>
+                <button class="filter-btn glass-pill" data-filter="villas">Villas</button>
+            </div>
+            <div class="portfolio-grid">
+                <div class="portfolio-item glass-frame animate-on-scroll" data-category="residences">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #1a1a2e, #2d1b69);">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Residence</span>
+                            <h3>The Sovereign Penthouse</h3>
+                            <p>Dubai, UAE — $45M</p>
+                            <a href="#" class="portfolio-link glass-button-sm">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item glass-frame animate-on-scroll" data-category="hotels">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #0f3460, #533483);">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Hotel</span>
+                            <h3>Celestial Grand Resort</h3>
+                            <p>Maldives — $120M</p>
+                            <a href="#" class="portfolio-link glass-button-sm">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item glass-frame animate-on-scroll" data-category="yachts">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #16213e, #1a1a2e);">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Yacht</span>
+                            <h3>Eclipse Superyacht</h3>
+                            <p>Mediterranean — $85M</p>
+                            <a href="#" class="portfolio-link glass-button-sm">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item glass-frame animate-on-scroll" data-category="villas">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #2d1b69, #0f3460);">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Villa</span>
+                            <h3>Villa Aurelia</h3>
+                            <p>Côte d'Azur — $62M</p>
+                            <a href="#" class="portfolio-link glass-button-sm">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item glass-frame animate-on-scroll" data-category="residences">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #533483, #16213e);">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Residence</span>
+                            <h3>Manhattan Crown Tower</h3>
+                            <p>New York, USA — $78M</p>
+                            <a href="#" class="portfolio-link glass-button-sm">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item glass-frame animate-on-scroll" data-category="hotels">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #1a1a2e, #0f3460);">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Hotel</span>
+                            <h3>Imperial Sapphire Palace</h3>
+                            <p>Tokyo, Japan — $200M</p>
+                            <a href="#" class="portfolio-link glass-button-sm">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax Divider -->
+    <section class="parallax-divider">
+        <div class="parallax-glass-overlay">
+            <div class="parallax-content animate-on-scroll">
+                <h2>"Luxury is not about <span class="gold-text">price</span>, it's about <span class="gold-text">presence</span>."</h2>
+                <p class="parallax-author">— The AURUM Philosophy</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section section-padding" id="testimonials">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-label glass-badge">Testimonials</span>
+                <h2 class="section-title">Voices of <span class="gold-text">Distinction</span></h2>
+                <div class="section-divider">
+                    <span class="divider-diamond">◇</span>
+                </div>
+            </div>
+            <div class="testimonials-carousel">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card glass-card animate-on-scroll">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <blockquote>"AURUM transformed our vision into a reality that exceeded every expectation. Their attention to detail is simply unmatched in the industry."</blockquote>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #D4AF37, #F5E6A3);"></div>
+                            <div class="author-info">
+                                <h4>Alexander Rothschild</h4>
+                                <p>CEO, Rothschild Capital</p>
+                            </div>
+                        </div>
+                        <div class="testimonial-quote-mark">"</div>
+                    </div>
+                    <div class="testimonial-card glass-card animate-on-scroll">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <blockquote>"The level of craftsmanship and sophistication in every element is beyond extraordinary. AURUM is the gold standard of luxury."</blockquote>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #C0C0C0, #E8E8E8);"></div>
+                            <div class="author-info">
+                                <h4>Isabelle Montclair</h4>
+                                <p>Duchess of Montclair</p>
+                            </div>
+                        </div>
+                        <div class="testimonial-quote-mark">"</div>
+                    </div>
+                    <div class="testimonial-card glass-card animate-on-scroll">
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <blockquote>"From concept to completion, the AURUM experience is nothing short of a masterpiece. They understand luxury at its deepest level."</blockquote>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #B76E79, #E8C4C8);"></div>
+                            <div class="author-info">
+                                <h4>Sheikh Hassan Al-Rashid</h4>
+                                <p>Royal Family of Abu Dhabi</p>
+                            </div>
+                        </div>
+                        <div class="testimonial-quote-mark">"</div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn glass-icon-btn" id="prevBtn">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <div class="carousel-dots" id="carouselDots"></div>
+                    <button class="carousel-btn glass-icon-btn" id="nextBtn">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section section-padding" id="contact">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <span class="section-label glass-badge">Contact</span>
+                <h2 class="section-title">Begin Your <span class="gold-text">Journey</span></h2>
+                <div class="section-divider">
+                    <span class="divider-diamond">◇</span>
+                </div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info animate-on-scroll">
+                    <h3>Get in Touch</h3>
+                    <p>Experience the exceptional. Our dedicated team of luxury consultants is ready to bring your vision to life.</p>
+                    <div class="contact-details">
+                        <div class="contact-item glass-card-sm">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Visit Us</h4>
+                                <p>One Mayfair Place, London W1K 7AA</p>
+                            </div>
+                        </div>
+                        <div class="contact-item glass-card-sm">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Call Us</h4>
+                                <p>+44 (0) 20 7946 0958</p>
+                            </div>
+                        </div>
+                        <div class="contact-item glass-card-sm">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email Us</h4>
+                                <p>concierge@aurum-luxury.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link glass-icon-btn"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link glass-icon-btn"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link glass-icon-btn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-link glass-icon-btn"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper animate-on-scroll">
+                    <form class="contact-form glass-card" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="firstName" required>
+                                <label for="firstName">First Name</label>
+                                <div class="input-line"></div>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="lastName" required>
+                                <label for="lastName">Last Name</label>
+                                <div class="input-line"></div>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required>
+                            <label for="email">Email Address</label>
+                            <div class="input-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <select id="interest" required>
+                                <option value="" disabled selected></option>
+                                <option value="architecture">Architecture</option>
+                                <option value="interior">Interior Design</option>
+                                <option value="yacht">Yacht & Aviation</option>
+                                <option value="concierge">Concierge Services</option>
+                                <option value="other">Other</option>
+                            </select>
+                            <label for="interest">Area of Interest</label>
+                            <div class="input-line"></div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" required></textarea>
+                            <label for="message">Your Message</label>
+                            <div class="input-line"></div>
+                        </div>
+                        <button type="submit" class="submit-btn glass-cta">
+                            <span>Send Inquiry</span>
+                            <i class="fas fa-paper-plane"></i>
+                            <div class="btn-shimmer"></div>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-glass">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="#" class="footer-logo">
+                            <span class="logo-icon">◇</span>
+                            <span class="logo-text">AURUM</span>
+                        </a>
+                        <p>Redefining ultra-luxury living since 2001. Where vision meets unparalleled craftsmanship.</p>
+                    </div>
+                    <div class="footer-links-col">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#">Architecture</a></li>
+                            <li><a href="#">Interior Design</a></li>
+                            <li><a href="#">Yacht & Aviation</a></li>
+                            <li><a href="#">Concierge</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-links-col">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">Press</a></li>
+                            <li><a href="#">Partners</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-newsletter">
+                        <h4>Private Newsletter</h4>
+                        <p>Exclusive updates for distinguished members.</p>
+                        <div class="newsletter-form glass-input-group">
+                            <input type="email" placeholder="Your email address">
+                            <button class="glass-button-sm"><i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 AURUM. All rights reserved.</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">Privacy</a>
+                        <a href="#">Terms</a>
+                        <a href="#">Cookies</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top glass-icon-btn" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
